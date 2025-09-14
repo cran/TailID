@@ -1,0 +1,14 @@
+a2101f42cddba2d401d1a6dc08e8581d *DESCRIPTION
+7f5df19b300a1c27ee2449dafe66cc6f *NAMESPACE
+c8c9a114f5d06e51c4af063ab4df2548 *NEWS.md
+9b8f05dce8fa766f01f7f00b7daeb836 *R/CI_shapeGPD.R
+502364688377eccef5e88f145e3cfd3b *R/TailID.R
+803b65cae1bc43a51e3c7c2a8970b38d *R/candidate_selection.R
+9dd746803e745e11d2fc2d8822d426ed *R/global_variables.R
+aea6e84afd915adeafe55a13004099ce *R/plot_TailID.R
+772edecbd45b009446e6d6666b544a2f *R/shape_evaluation.R
+b81135bc5402575cf224a30bf47511e6 *man/CI_shapeGPD.Rd
+db11cb6abe88da21970f6ec847d31fc0 *man/TailID.Rd
+38457df8779c5793839e25a6fed16302 *man/candidate_selection.Rd
+a6ebb15490b6c11326190aa439945b9f *man/plot_TailID.Rd
+c05dc78be896ea1e0b7b735098429e3e *man/shape_evaluation.Rd
